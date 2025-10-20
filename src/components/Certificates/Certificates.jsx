@@ -23,7 +23,6 @@ function Certificates() {
               imgPath={cert1}
               title="Certificate 1"
               description="Description of Certificate 1."
-              link="https://example.com/cert1"
             />
           </Col>
 
@@ -32,7 +31,6 @@ function Certificates() {
               imgPath={cert2}
               title="Certificate 2"
               description="Description of Certificate 2."
-              link="https://example.com/cert2"
             />
           </Col>
 
@@ -41,7 +39,6 @@ function Certificates() {
               imgPath={cert3}
               title="Certificate 3"
               description="Description of Certificate 3."
-              link="https://example.com/cert3"
             />
           </Col>
         </Row>
