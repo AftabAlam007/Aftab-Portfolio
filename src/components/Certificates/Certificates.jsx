@@ -14,7 +14,7 @@ function Certificates() {
         <h1 className="certificate-heading">
           My <strong className="purple">Certificates </strong>
         </h1>
-        <p style={{ color: "white" }}>
+        <p style={{ color: "white", marginTop: "20px" }}>
           Here are some of the certificates I've earned.
         </p>
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
