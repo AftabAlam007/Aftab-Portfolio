@@ -6,12 +6,14 @@ import logo from "../Assets/logo1.mp4";
 import Button from "react-bootstrap/Button";
 import { Link } from "react-router-dom";
 import { CgGitFork } from "react-icons/cg";
+import pdf from "../Assets/Aftab_resume.pdf";
 
 import {
   AiFillStar,
   AiOutlineHome,
   AiOutlineFundProjectionScreen,
   AiOutlineUser,
+  AiOutlineDownload,
 } from "react-icons/ai";
 
 import { CgFileDocument } from "react-icons/cg";
@@ -108,6 +110,16 @@ function NavBar() {
               >
                 <CgFileDocument style={{ marginBottom: "2px" }} /> Resume
               </Nav.Link>
+            </Nav.Item>
+
+            <Nav.Item className="fork-btn">
+              <Button
+                href={pdf}
+                target="_blank"
+                className="fork-btn-inner"
+              >
+                <AiOutlineDownload style={{ fontSize: "1.2em" }} /> Download CV
+              </Button>
             </Nav.Item>
 
             <Nav.Item className="fork-btn">
