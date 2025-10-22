@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 <h1 align="center">Hi 👋, I'm Md Aftab Alam</h1>
 <h3 align="center">🚀 A passionate Full Stack Java Developer from India</h3>
 
@@ -135,3 +136,6 @@
   <img src="https://raw.githubusercontent.com/ashutosh00710/github-readme-activity-graph/master/graph/graph.png?username=AftabAlam007&theme=react-dark" alt="Activity Graph"/>
 </p>
 >>>>>>> acf86359b1727a69b367f105db8dc4e0afd40758
+=======
+# Aftab_Portfolio
+>>>>>>> 49009c25d2559d719605326d74caa1f5c896fe38
