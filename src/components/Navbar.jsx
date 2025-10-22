@@ -117,8 +117,9 @@ function NavBar() {
                 href={pdf}
                 target="_blank"
                 className="fork-btn-inner"
+                style={{ fontSize: "0.7em", padding: "0.2rem 0.6rem" }}
               >
-                <AiOutlineDownload style={{ fontSize: "1.2em" }} /> Download CV
+                <AiOutlineDownload style={{ fontSize: "0.9em" }} /> Download CV
               </Button>
             </Nav.Item>
 

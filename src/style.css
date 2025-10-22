@@ -181,7 +181,7 @@ button:focus {
 
 .navbar-nav .nav-item {
   position: relative;
-  margin-left: 20px;
+  margin-left: 30px;
 }
 
 .navbar-nav .nav-item a {
@@ -207,6 +207,11 @@ button:focus {
 
 .navbar-nav .nav-item a:hover::after {
   width: 100%;
+}
+
+.navbar-nav .nav-item a:hover {
+  background-color: rgba(201, 80, 244, 0.2);
+  border-radius: 5px;
 }
 
 /* --------- */
@@ -450,7 +455,17 @@ button:focus {
 /* --------- */
 .project-section {
   position: relative !important;
-  padding-top: 150px !important;
+  padding-top:200px !important;
+  padding-bottom: 30px !important;
+  background-image: var(--section-background-color) !important;
+}
+
+/* --------- */
+/* Certificates */
+/* --------- */
+.certificate-section {
+  position: relative !important;
+  padding-top: 200px !important;
   padding-bottom: 30px !important;
   background-image: var(--section-background-color) !important;
 }
@@ -608,7 +623,7 @@ button:focus {
 
 .resume-section {
   position: relative !important;
-  padding-top: 110px !important;
+  padding-top: 150px !important;
   padding-bottom: 30px !important;
   background-image: var(--section-background-color) !important;
   color: white !important;

@@ -21,24 +21,21 @@ function Certificates() {
           <Col md={4} className="certificate-card">
             <CertificateCard
               imgPath={cert1}
-              title="Certificate 1"
-              description="Description of Certificate 1."
+              
             />
           </Col>
 
           <Col md={4} className="certificate-card">
             <CertificateCard
               imgPath={cert2}
-              title="Certificate 2"
-              description="Description of Certificate 2."
+              
             />
           </Col>
 
           <Col md={4} className="certificate-card">
             <CertificateCard
               imgPath={cert3}
-              title="Certificate 3"
-              description="Description of Certificate 3."
+             
             />
           </Col>
         </Row>

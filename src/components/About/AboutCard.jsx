@@ -16,7 +16,7 @@ function AboutCard() {
             <br />
             🎓 I completed my B.Tech in Computer Science and Engineering from
             Cambridge Institute of Technology, Ranchi, under{" "}
-            <span className="purple"> Jharkhand Technological University</span>
+            <span className="purple"> Jharkhand University of Technology</span>
             <br />
             <br />
             Apart from coding, some other activities that I love to do!
