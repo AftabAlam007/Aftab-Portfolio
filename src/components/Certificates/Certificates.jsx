@@ -2,9 +2,8 @@ import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
 import CertificateCard from "./CertificateCards";
 import Particle from "../Particle";
-import cert1 from "../../Assets/cert1.png"; // Replace with actual certificate images
+import My_Image1 from "../../Assets/My_Image1.png"; // Replace with actual certificate images
 import cert2 from "../../Assets/cert2.png";
-import cert3 from "../../Assets/cert3.png";
 
 function Certificates() {
   return (
@@ -20,19 +19,15 @@ function Certificates() {
         <Row style={{ justifyContent: "center", paddingBottom: "10px" }}>
           <Col md={4} className="certificate-card">
             <CertificateCard
-              imgPath={cert1}
+              imgPath={My_Image1}
+
             />
           </Col>
 
           <Col md={4} className="certificate-card">
             <CertificateCard
               imgPath={cert2}
-            />
-          </Col>
 
-          <Col md={4} className="certificate-card">
-            <CertificateCard
-              imgPath={cert3}
             />
           </Col>
         </Row>
