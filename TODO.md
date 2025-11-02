@@ -1,4 +1,3 @@
-- [x] Remove Twitter social icon and link from src/components/Home/Home2.jsx
-- [x] Remove Twitter social icon and link from src/components/Footer.jsx
-- [x] Remove My_Image import and third CertificateCard from src/components/Certificates/Certificates.jsx
-- [x] Delete src/Assets/My_Image.png file
+# TODO List for Making Profile Image Circular
+
+- [x] Add border-radius: 50% to the image style in Home2.jsx

@@ -4,7 +4,6 @@ import CertificateCard from "./CertificateCards";
 import Particle from "../Particle";
 import cert1 from "../../Assets/cert1.png"; // Replace with actual certificate images
 import cert2 from "../../Assets/cert2.png";
-import cert3 from "../../Assets/cert3.png";
 
 function Certificates() {
   return (
@@ -21,18 +20,14 @@ function Certificates() {
           <Col md={4} className="certificate-card">
             <CertificateCard
               imgPath={cert1}
+
             />
           </Col>
 
           <Col md={4} className="certificate-card">
             <CertificateCard
               imgPath={cert2}
-            />
-          </Col>
 
-          <Col md={4} className="certificate-card">
-            <CertificateCard
-              imgPath={cert3}
             />
           </Col>
         </Row>

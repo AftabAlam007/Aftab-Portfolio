@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/My_Image1.png";
+import myImg from "../../Assets/My_Image1.jpg";
 import Tilt from "react-parallax-tilt";
 import {
   AiFillGithub,
@@ -49,7 +49,7 @@ function Home2() {
           </Col>
           <Col md={4} className="myAvtar">
             <Tilt>
-              <img src={myImg} className="img-fluid" alt="avatar" />
+              <img src={myImg} className="img-fluid" alt="avatar" style={{ border: '6px solid black', borderRadius: '50%' }} />
             </Tilt>
           </Col>
         </Row>
@@ -70,7 +70,6 @@ function Home2() {
                   <AiFillGithub />
                 </a>
               </li>
-
               <li className="social-icons">
                 <a
                   href="https://www.linkedin.com"
